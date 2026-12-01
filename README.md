@@ -1,10 +1,9 @@
 # 🌐 Consumidor de API — Consulta CEP (ViaCEP)
 
 Aplicação web desenvolvida para consultar endereços brasileiros a partir de um CEP, com foco prático no consumo de APIs REST e manipulação assíncrona de dados em JSON.
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Online-brightgreen?style=for-the-badge&logo=github)]([https://MarcusAdamussi.github.io/viaCEP/](https://marcusadamussi.github.io/viaCEP/))
+[![GitHub Pages](https://img.shields.io/badge/GITHUB%20PAGES-ONLINE-brightgreen?logo=github)](https://marcusadamussi.github.io/viaCEP/)
 
-> 📌 **Acesse o projeto ao vivo:** [https://MarcusAdamussi.github.io/lista-de-tarefas/](https://MarcusAdamussi.github.io/viaCEP/)
----
+> 📌 **Acesse o projeto ao vivo:** https://marcusadamussi.github.io/viaCEP/
 
 ## 💻 Sobre o Projeto
 
